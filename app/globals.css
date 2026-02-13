@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+:root {
+  --background: #000000;
+  --foreground: #ffffff;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =======================
+   BOTPRESS STYLES (SAFE)
+   ======================= */
+
+.bp-webchat-container {
+  border-radius: 16px !important;
+  border: 1px solid #d4af37 !important;
+  box-shadow: 0 0 40px rgba(212, 175, 55, 0.25) !important;
+}
+
+.bp-header {
+  background: black !important;
+  color: #d4af37 !important;
+  letter-spacing: 0.2em !important;
+}
+
+.bp-message-content {
+  color: white !important;
+}
+
+.bp-message.bp-from-user .bp-message-content {
+  background: #d4af37 !important;
+  color: black !important;
+}
+
+.bp-message.bp-from-bot .bp-message-content {
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+.bp-composer textarea {
+  color: white !important;
+}
+
+.bp-widget-web {
+  bottom: 24px !important;
+  right: 24px !important;
+}
+
+.bp-webchat-container,
+.bp-webchat-widget {
+  z-index: 999999 !important;
+}
+html, body {
+  height: auto;
+  overflow-y: auto;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes underline {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+.animate-underline {
+  animation: underline 0.8s ease forwards;
+}
+
+.animate-card {
+  animation: fadeIn 0.7s ease forwards;
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-card {
+  animation: fadeUp 0.6s ease forwards;
+}
+
+@keyframes underline {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.animate-underline {
+  animation: underline 0.8s ease forwards;
+  transform-origin: left;
+}
+/* ===============================
+   DHARMA BUDDY – PREMIUM THEME
+================================ */
+
+/* Chat container */
+.bp-webchat-container {
+  border-radius: 18px !important;
+  border: 1px solid rgba(212, 175, 55, 0.4) !important;
+  box-shadow: 0 0 40px rgba(212, 175, 55, 0.25) !important;
+  backdrop-filter: blur(10px);
+}
+
+/* Header */
+.bp-header {
+  background: black !important;
+  color: #d4af37 !important;
+  letter-spacing: 0.25em !important;
+  font-weight: 500;
+}
+
+/* Messages */
+.bp-message-content {
+  font-family: inherit !important;
+  font-size: 14px;
+}
+
+/* Bot message */
+.bp-message.bp-from-bot .bp-message-content {
+  background: rgba(255,255,255,0.08) !important;
+  color: #f5f5f5 !important;
+}
+
+/* User message */
+.bp-message.bp-from-user .bp-message-content {
+  background: #d4af37 !important;
+  color: black !important;
+}
+
+/* Input */
+.bp-composer textarea {
+  color: white !important;
+}
+
+/* Floating button */
+.bp-widget-web {
+  bottom: 24px !important;
+  right: 24px !important;
+  z-index: 999999 !important;
+}
+@keyframes fadeIn {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}
+
+@keyframes slideLeft {
+  from { opacity: 0; transform: translateX(-40px) }
+  to { opacity: 1; transform: translateX(0) }
+}
+
+@keyframes slideRight {
+  from { opacity: 0; transform: translateX(40px) }
+  to { opacity: 1; transform: translateX(0) }
+}
+
+@keyframes underline {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+.animate-fade-in {
+  animation: fadeIn 1.2s ease forwards;
+}
+
+.animate-slide-left {
+  animation: slideLeft 1.2s ease forwards;
+}
+
+.animate-slide-right {
+  animation: slideRight 1.2s ease forwards;
+}
+
+.animate-underline {
+  animation: underline 1s ease forwards;
+}
